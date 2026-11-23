@@ -100,6 +100,19 @@ const projects = [
     ],
     link: "PROJECT-PAGES/AIRPORT-PROJECT/airport-page.html"
   },
+  {
+    id: 10,
+    title: "Adapting for Attention",
+    date: "Fall 2026",
+    sortDate: "2026-11-18",
+    images: [
+      "PROJECT-PAGES/ATTENTION-PROJECT/Atmospheric_Shot_cover.jpg",
+      "PROJECT-PAGES/ATTENTION-PROJECT/trans_diagram_justrender.webp",
+      "PROJECT-PAGES/ATTENTION-PROJECT/DSC03843.jpg",
+      "PROJECT-PAGES/ATTENTION-PROJECT/DSC03852.jpg",
+    ],
+    link: "PROJECT-PAGES/ATTENTION-PROJECT/attention-page.html"
+  },
 ];
 
 const gridContainer = document.getElementById("project-grid");
