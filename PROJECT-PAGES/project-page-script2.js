@@ -79,18 +79,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const update = (animate = true) => {
         track.style.transition = animate ? 'transform 0.35s ease' : 'none';
-        track.style.transform = `translateX(-${currentIndex * 100}%)`;
-
+        track.style.transform = `translateX(-${currentIndex * viewport.clientWidth}px)`;
+      
         if (captionDisplay) {
           captionDisplay.textContent = captions[currentIndex] || '';
         }
-
+      
         dotsContainer.querySelectorAll(`.${dotClass}`).forEach((dot, index) => {
           const isActive = index === currentIndex;
           dot.classList.toggle('active', isActive);
           dot.setAttribute('aria-current', isActive ? 'true' : 'false');
         });
-
+      
         prevButton.disabled = false;
         nextButton.disabled = false;
         updateNavPosition();
