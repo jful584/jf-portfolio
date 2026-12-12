@@ -113,6 +113,30 @@ const projects = [
     ],
     link: "PROJECT-PAGES/ATTENTION-PROJECT/attention-page.html"
   },
+
+  {
+    id: 11,
+    title: "The Cat's In The Barrel",
+    date: "Fall 2026",
+    sortDate: "2026-12-10",
+    images: [
+      "PROJECT-PAGES/CATBARREL-PROJECT/DSC04081.jpg",
+      "PROJECT-PAGES/CATBARREL-PROJECT/PLANS AND ELEVATIONS.webp",
+    ],
+    link: "PROJECT-PAGES/CATBARREL-PROJECT/catbarrel-page.html"
+  },
+  {
+    id: 12,
+    title: "Frame and Skin",
+    date: "Fall 2026",
+    sortDate: "2026-10-20",
+    images: [
+      "PROJECT-PAGES/SKIN-PROJECT/IMG_5801.jpg",
+      "PROJECT-PAGES/SKIN-PROJECT/IMG_6507.jpg",
+      "PROJECT-PAGES/SKIN-PROJECT/insideshotedit1.jpg",
+    ],
+    link: "PROJECT-PAGES/SKIN-PROJECT/skin-page.html"
+  },
 ];
 
 const gridContainer = document.getElementById("project-grid");
