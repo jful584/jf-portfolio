@@ -131,7 +131,7 @@ const projects = [
     date: "Fall 2026",
     sortDate: "2026-10-20",
     images: [
-      "PROJECT-PAGES/SKIN-PROJECT/IMG_5801.jpg",
+      "PROJECT-PAGES/SKIN-PROJECT/IMG_5801.JPG",
       "PROJECT-PAGES/SKIN-PROJECT/IMG_6507.jpg",
       "PROJECT-PAGES/SKIN-PROJECT/insideshotedit1.jpg",
     ],
