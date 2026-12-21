@@ -137,6 +137,16 @@ const projects = [
     ],
     link: "PROJECT-PAGES/SKIN-PROJECT/skin-page.html"
   },
+  {
+    id: 13,
+    title: "FSU Football Recruiting Photoshoot",
+    date: "Summer 2024",
+    sortDate: "2024-6-20",
+    images: [
+      "PROJECT-PAGES/FSU-PROJECT/fsurecruitproj copy.webp"
+    ],
+    link: "PROJECT-PAGES/FSU-PROJECT/fsu-page.html"
+  },
 ];
 
 const gridContainer = document.getElementById("project-grid");
